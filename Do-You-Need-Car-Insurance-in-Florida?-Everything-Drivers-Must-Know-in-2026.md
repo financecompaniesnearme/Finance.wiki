@@ -108,7 +108,7 @@ Based on the latest data from multiple rate-tracking sources, here are the most 
 
 Jacksonville tends to have the lowest car insurance costs among major Florida cities, while Miami drivers pay the most — a difference that can reach over $700 per year.
 
-### ## FAQ: Florida Car Insurance Questions Answered 
+## FAQ: Florida Car Insurance Questions Answered 
 
 1. Is car insurance required in Florida if I don't drive my car?
 
